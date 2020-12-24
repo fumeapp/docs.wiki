@@ -1,0 +1,18 @@
+- Full code coverage for the Fume API (January)
+  - Automated tests and coverage
+  - Require successful tests and a coverage % for PR's
+- Fume Youtube (January)
+  - Release initial videos demonstrating features
+  - Each video no longer than 30-45 seconds
+  - Videos to match upcoming features
+  - Check out [this course](https://photography.tutsplus.com/courses/pro-screencasting-for-the-rest-of-us)
+- Upcoming features (Post-January)
+  - Project+Environment-level [Metrics](/fumeapp/fume/issues/82)
+  - Integration with [Google Cloud](/fumeapp/fume/issues/86)
+  - Integration with Microsoft Azure
+- Localisation (Post-January)
+  - Language translation, starting with Chinese, then Japanese, harness [i18n](https://i18n.nuxtjs.org/) and [v8 i18n](https://laravel.com/docs/8.x/localization)
+- Dynamic environments
+  - Environments instantly pop up and down based on branch prefixes
+  - Domain mappings are also created and 
+- (AWS) Lambda+CDN deployments where Nuxt.js controls the Cache-Control of a route/page and invalidates it
